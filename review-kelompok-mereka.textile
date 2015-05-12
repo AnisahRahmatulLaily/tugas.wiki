@@ -1,0 +1,28 @@
+NAMA ANGGOTA : 1. Loudry Tivvany Aijen (180)
+	2. Denny Rizki Prilatama (181)
+	3. Abdul Aziz (183)
+LINK GITHUB	: https://github.com/galihww/TugasBesar.git
+PROGRES KE	: 1
+TOPIK	: Class Obyek dan Enkapsulasi
+NO	ASPEK PENILAIAN	HASIL
+1.	Nama class dan obyek sesuai dengan rancangan	Sesuai(tapi belum ada objeknya)
+2	Jumlah class dan obyek sesuai dengan rancangan	Sesuai (tapi objeknya belum ada rancangan)
+3	Method input() berfungsi untuk memasukkan inputan
+Method jumlah_kondisi() berfungsi untuk memasukkan jumlah stop kontak dan menyeleksi kondisinya
+Method analisis() berfungsi untuk menganalisis inputan sesuai atau tidak
+Method hitung() berfungsi untuk menghitung luas
+Method hitung_rasio() berfungsi untuk menghitung rasio
+Method tampil() berfungsi untuk menampilkan hasil	 sesuai
+4	Method input() berfungsi untuk memasukkan inputan dibuat oleh Denny
+Method jumlah_kondisi() berfungsi untuk memasukkan jumlah stop kontak dan menyeleksi kondisinya dibuat oleh Denny 
+Method analisis() berfungsi untuk menganalisis inputan sesuai atau tidak dibuat oleh Loudry
+Method hitung() berfungsi untuk menghitung luas dibuat oleh Aziz
+Method hitung_rasio() berfungsi untuk menghitung rasio dibuat oleh Loudry 
+Method tampil() berfungsi untuk menampilkan hasil dibuat oleh Aziz	 sesuai
+
+Reviewer
+
+(Nama) :
+1.	 Putri surya nur jazilah (201410370311147)
+2.	 Annisah Rahma L (201410370311150)
+3.	 Nurnaningsih (2014103703164)
